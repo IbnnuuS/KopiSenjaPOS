@@ -1,4 +1,4 @@
-# ☕ Kopi Senja POS System
+# Kopi Senja POS System
 
 <div align="center">
   <img src="public/assets/images/logos/favicon.png" alt="logo" width="100" />
@@ -32,10 +32,15 @@ Built with **Laravel 12**, it features a robust backend, real-time calculation l
 <!-- Add screenshots here -->
 <p align="center">
   <b>POS Interface</b><br>
-  (Add screenshot of POS page here)
+  <img width="1919" height="908" alt="image" src="https://github.com/user-attachments/assets/ddd7fac0-e620-460b-aa6f-265441ff1d1d" />
+  <img width="1919" height="909" alt="image" src="https://github.com/user-attachments/assets/7a4f11f5-051a-491c-b347-85bc96c720f4" />
+  <img width="328" height="564" alt="image" src="https://github.com/user-attachments/assets/fc396d31-e8e6-4889-a5f3-357f4aa3fe69" />
   <br><br>
   <b>Admin Dashboard</b><br>
-  (Add screenshot of Dashboard here)
+  <img width="1919" height="908" alt="image" src="https://github.com/user-attachments/assets/44ed7166-2179-4df4-a789-48eebe87f85b" />
+  <img width="1902" height="909" alt="image" src="https://github.com/user-attachments/assets/98a52bc6-53dd-4c68-a98b-5781fce09333" />
+
+
 </p>
 </details>
 
@@ -71,8 +76,8 @@ Follow these steps to set up the project locally:
 1.  **Clone the Repository**
 
     ```bash
-    git clone https://github.com/yourusername/pos-app.git
-    cd pos-app
+    git clone https://github.com/IbnnuuS/KopiSenjaPOS.git
+    cd KopiSenjaPOS
     ```
 
 2.  **Install Dependencies**
@@ -106,18 +111,7 @@ Follow these steps to set up the project locally:
     php artisan serve
     ```
     Access the app at `http://127.0.0.1:8000`
-
-## 👤 Default Accounts
-
-The seeder creates the following accounts for testing:
-
-| Role        | Email                 | Password   | Access                       |
-| :---------- | :-------------------- | :--------- | :--------------------------- |
-| **Admin**   | `admin@example.com`   | `password` | Dashboard, Reports, Settings |
-| **Cashier** | `cashier@example.com` | `password` | POS Interface                |
-
 ---
-
 <p align="center">
   Start your coffee shop journey with <b>Kopi Senja</b> ☕
 </p>
